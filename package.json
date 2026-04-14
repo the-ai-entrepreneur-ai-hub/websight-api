@@ -1,0 +1,16 @@
+{
+  "name": "websight-api",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "AI-Native Web Intelligence API — extract everything from any URL in one call",
+  "main": "src/main.js",
+  "dependencies": {
+    "apify": "^3.2.6",
+    "cheerio": "^1.0.0",
+    "puppeteer": "^23.0.0",
+    "whois-json": "^2.0.4"
+  },
+  "scripts": {
+    "start": "node src/main.js"
+  }
+}
