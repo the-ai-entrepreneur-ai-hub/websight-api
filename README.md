@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://apify.com/george.the.developer/websight-api"><img src="https://img.shields.io/badge/Apify-Actor-00B3E6?style=for-the-badge&logo=apify&logoColor=white" alt="Apify Actor" /></a>
+  <a href="https://apify.com/george.the.developer/websight-api?fpr=bbquoh"><img src="https://img.shields.io/badge/Apify-Actor-00B3E6?style=for-the-badge&logo=apify&logoColor=white" alt="Apify Actor" /></a>
   <img src="https://img.shields.io/badge/Price-$0.005%2Fpage-10B981?style=for-the-badge" alt="Price" />
   <img src="https://img.shields.io/badge/Modules-7-8B5CF6?style=for-the-badge" alt="Modules" />
   <img src="https://img.shields.io/badge/Response-<2s-F59E0B?style=for-the-badge" alt="Speed" />
@@ -615,14 +615,14 @@ The API returns a 502 status with `{ "url": "...", "error": "Failed to fetch: ..
 
 ## Links
 
-- **Apify Store**: [george.the.developer/websight-api](https://apify.com/george.the.developer/websight-api)
+- **Apify Store**: [george.the.developer/websight-api](https://apify.com/george.the.developer/websight-api?fpr=bbquoh)
 - **API Endpoint**: `https://george-the-developer--websight-api.apify.actor`
-- **Author**: [george.the.developer](https://apify.com/george.the.developer) on Apify
+- **Author**: [george.the.developer](https://apify.com/george.the.developer?fpr=bbquoh) on Apify
 
 ---
 
 <p align="center">
-  Built by <a href="https://apify.com/george.the.developer">george.the.developer</a>
+  Built by <a href="https://apify.com/george.the.developer?fpr=bbquoh">george.the.developer</a>
   <br/>
   <sub>WebSight API — See the web the way AI sees it.</sub>
 </p>
